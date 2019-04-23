@@ -7,6 +7,7 @@ Homebrew将工具安装在自己创建的/usr/local/Cellar目录下，并在/usr
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
+
 Mac OS默认安装了ruby，通过ruby可以成功安装Homebrew。
 
 使用命令
@@ -16,7 +17,7 @@ Mac OS默认安装了ruby，通过ruby可以成功安装Homebrew。
 
 
 命令|说明
-
+-|-
 brew search [TEXT|/REGEX/]|搜索软件
 
 brew (info|home|options)  [FORMULA...]|查询软件信息
