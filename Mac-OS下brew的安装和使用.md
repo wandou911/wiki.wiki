@@ -1,57 +1,40 @@
 Homebrew是一款Mac OS上的软件包管理工具，通过它可以很方便的安装/卸载软件工具等，类似于Linux下的apt-get，node的npm等包管理工具。
+
 Homebrew将工具安装在自己创建的/usr/local/Cellar目录下，并在/usr/local/bin建立这些工具的符号链接。
+
 安装brew
 打开终端，执行下面的命令。
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 Mac OS默认安装了ruby，通过ruby可以成功安装Homebrew。
+
 使用命令
+
 通用类
 
 
 
-命令
-说明
+命令|说明
+
+brew search [TEXT|/REGEX/]|搜索软件
+
+brew (info|home|options)  [FORMULA...]|查询软件信息
+
+brew install FORMULA...|安装软件
+
+brew update|更新brew和所有软件包
+
+brew upgrade [FORMULA...]|更新软件包
+
+brew uninstall FORMULA...|卸载软件包
+
+brew list [FORMULA...]|罗列所有已安装的软件包
+
+brew outdated|查看哪些软件包需要更新
 
 
-
-
-brew search [TEXT|/REGEX/]
-搜索软件
-
-
-brew (info|home|options)  [FORMULA...]
-查询软件信息
-
-
-brew install FORMULA...
-安装软件
-
-
-brew update
-更新brew和所有软件包
-
-
-brew upgrade [FORMULA...]
-更新软件包
-
-
-brew uninstall FORMULA...
-卸载软件包
-
-
-brew list [FORMULA...]
-罗列所有已安装的软件包
-
-
-brew outdated
-查看哪些软件包需要更新
-
-
-brew deps FORMULA
-显示包依赖
-
-
+brew deps FORMULA|显示包依赖
 
 帮助类
 
