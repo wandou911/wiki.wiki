@@ -62,17 +62,17 @@ brew安装程序的过程中需要用到苹果的Xcode中的编译器，Xcode可
 
 ## 推荐软件包
 
-* [coreutils](https://link.jianshu.com/?t=https%3A%2F%2Fwww.gnu.org%2Fsoftware%2Fcoreutils)
+* [coreutils](https%3A%2F%2Fwww.gnu.org%2Fsoftware%2Fcoreutils)
 
-* [openssl](https://link.jianshu.com/?t=https%3A%2F%2Fopenssl.org%2F)
+* [openssl](https%3A%2F%2Fopenssl.org%2F)
 
-* [xz](https://link.jianshu.com/?t=https%3A%2F%2Ftukaani.org%2Fxz%2F)
+* [xz](https%3A%2F%2Ftukaani.org%2Fxz%2F)
 
-* [wget](https://link.jianshu.com/?t=https%3A%2F%2Fwww.gnu.org%2Fsoftware%2Fwget%2F)
+* [wget](https://www.gnu.org%2Fsoftware%2Fwget%2F)
 
-* [lrzsz](https://link.jianshu.com/?t=http%3A%2F%2Fwww.ohse.de%2Fuwe%2Fsoftware%2Flrzsz.html)
+* [lrzsz](https://www.ohse.de%2Fuwe%2Fsoftware%2Flrzsz.html)
 
 
 软件包的更多详细信息可以通过brew info 软件包名或者brew home 软件包名来查看。
 
-参考链接：[https://www.jianshu.com/p/ab50ea8b13d6]()
+参考链接：[Mac OS下brew的安装和使用](https://www.jianshu.com/p/ab50ea8b13d6)
