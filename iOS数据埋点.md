@@ -10,7 +10,7 @@
 
 [iOS AOP 框架 - Aspects 源码解读](https://juejin.im/post/5a2fd67b5188253e2470f2f8)
 
-[iOS数据埋点统计方案(附Demo)](https://www.jianshu.com/p/3ac8130b72eb)
+[iOS数据埋点统计方案(附AopTestDemo)](https://www.jianshu.com/p/3ac8130b72eb)
 
 [iOS无埋点方案](http://blog.ipalfish.com/?p=991)
 
