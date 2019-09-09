@@ -6,7 +6,11 @@
 
 [iOS无埋点数据SDK的整体设计与技术实现](https://www.jianshu.com/p/5f16e1de6d5a)
 
+[iOS进阶补完计划--打点上报、无痕埋点](https://www.jianshu.com/p/ddbfa8037e64)
+[kTBehaviorDemo 下载](https://github.com/kiritoSong/kTBehaviorDemo)
+
 [一个基于运行时与单元测试的可复用且解耦的用户统计思路(编程小翁)](http://www.jianshu.com/p/0497afdad36d)
+[Demo 下载](https://github.com/weng1250/UserStatisticsWithRuntime.git)
 
 [iOS AOP 框架 - Aspects 源码解读](https://juejin.im/post/5a2fd67b5188253e2470f2f8)
 
