@@ -5,8 +5,11 @@
 
 解决方法:
 
- ## 首先实现WKUIDelegate代理方法
+## 首先实现WKUIDelegate代理方法
 
+```
+_webView.UIDelegate = self;
+```
 ## 解决唤不起打电话和跳转系统应用的方法
 
 ```
