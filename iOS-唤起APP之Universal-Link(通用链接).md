@@ -205,4 +205,6 @@ Xcode 11.0以下版本
 
 #### 4 [iOS 唤起APP之Universal Link(通用链接)](https://www.cnblogs.com/guoshaobin/p/11164000.html)
 
+#### 5 [Universal Link 前端部署采坑记](https://awhisper.github.io/2017/09/02/universallink/)
+
 
