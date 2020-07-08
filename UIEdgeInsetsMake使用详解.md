@@ -1,11 +1,11 @@
 *   **示例**
     在创建button的时候经常需要在button上添加图片和按钮，而且一般情况下我们需要的都是图片在上、标题在下的效果（灰色的为button）：
 
-![image](//upload-images.jianshu.io/upload_images/1350207-bede9419b3111916.png?imageMogr2/auto-orient/strip|imageView2/2/w/159)
+![image](https://upload-images.jianshu.io/upload_images/1350207-bede9419b3111916.png?imageMogr2/auto-orient/strip|imageView2/2/w/159)
 
 而当我们设置好title和image后发现是图片居左，标题居右的：
 
-![image](//upload-images.jianshu.io/upload_images/1350207-937a83ddeff192d3.png?imageMogr2/auto-orient/strip|imageView2/2/w/161)
+![image](https://upload-images.jianshu.io/upload_images/1350207-937a83ddeff192d3.png?imageMogr2/auto-orient/strip|imageView2/2/w/161)
 
 当然这不是我们想要的效果，于是通过设置*UIEdgeInsetsMake*属性来达到我们想要的效果，但具体是要设置多少，每次做的时候我总是在尝试，一点一点的去试，直达到想要的效果，这样做事非常让人头疼的，而且对原理什么的完全不清楚，更让人头疼的是万一修改需求，例如字体的多少或者大小发生了变化，那么又要一顿狂试，疯了的感觉，有木有！于是有一天（也就是今天）我终于受不了了，开始研究*UIEdgeInsetsMake*到底是个什么鬼东西。
 
@@ -77,7 +77,7 @@ UIEdgeInsets实际就是一个结构体（之前在这写的是枚举，感谢[�
 
 效果：
 
-![image](//upload-images.jianshu.io/upload_images/1350207-8a73fc65eefbda68.png?imageMogr2/auto-orient/strip|imageView2/2/w/159)
+![image](https://upload-images.jianshu.io/upload_images/1350207-8a73fc65eefbda68.png?imageMogr2/auto-orient/strip|imageView2/2/w/159)
 
 图片和标题好像有点近，好办，再加一点：
 
@@ -88,7 +88,7 @@ UIEdgeInsets实际就是一个结构体（之前在这写的是枚举，感谢[�
 
 分开了：
 
-![image](//upload-images.jianshu.io/upload_images/1350207-db7763afc1e8a4d5.png?imageMogr2/auto-orient/strip|imageView2/2/w/151)
+![image](https://upload-images.jianshu.io/upload_images/1350207-db7763afc1e8a4d5.png?imageMogr2/auto-orient/strip|imageView2/2/w/151)
 
 * * *
 
