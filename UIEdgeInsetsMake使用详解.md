@@ -23,7 +23,7 @@ typedef struct UIEdgeInsets {
 
 UIEdgeInsets实际就是一个结构体（之前在这写的是枚举，感谢[无刃之刃](https://www.jianshu.com/users/c277bd77c964/timeline)提出的错误），*UIEdgeInsetsMake(<#CGFloat top#>, <#CGFloat left#>, <#CGFloat bottom#>, <#CGFloat right#>)*要设置的就是四个边距，先看一张图：
 
-![image](//upload-images.jianshu.io/upload_images/1350207-5ea71c94e013a67f.png?imageMogr2/auto-orient/strip|imageView2/2/w/300)
+![image](https://upload-images.jianshu.io/upload_images/1350207-5ea71c94e013a67f.png?imageMogr2/auto-orient/strip|imageView2/2/w/300)
 
 > 图中，蓝色标识为可变区域， 绿色标识为不变区域。**UIEdgeInsets**结构体的属性**top**与**bottom**为一对，用来指定纵向可变区域（黑色虚线矩形），**left**与**right**为一对，用来指定横向可变区域(白色虚线矩形)。当UIButton/UIImageView的**size**大于UIImage的**size**时，会调整图片中可变区域大小以铺满整个控件,具体调整规则如下：<br>
 > (1)控件宽度大于图片宽度，拉伸白色虚线矩形<br>
@@ -67,7 +67,7 @@ UIEdgeInsets实际就是一个结构体（之前在这写的是枚举，感谢[�
 
 效果：
 
-![image](//upload-images.jianshu.io/upload_images/1350207-7bcc0a7b03bee41e.png?imageMogr2/auto-orient/strip|imageView2/2/w/156)
+![image](https://upload-images.jianshu.io/upload_images/1350207-7bcc0a7b03bee41e.png?imageMogr2/auto-orient/strip|imageView2/2/w/156)
 
 大家可能注意到了我设置image偏移量的时候并不是设置的*-button.titleLabel.bounds.size.width*，而是*-button.titleLabel.intrinsicContentSize.width*，因为在iOS8之后*-button.titleLabel.bounds.size.width*的值为0，经多方搜索才找到一个替代的方法，这样设置的意义就是将*image*的偏移量距右边的距离减少了*titleLabel*的宽度，由于默认是向左便宜了这么多，我们这样设置之后相当于抵消了左移的偏移量，所以图片就居中了，对于title道理是一样的。这一点明白之后剩下的就没什么难题了，继续，*title*下移，*image*上移：
 
