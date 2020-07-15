@@ -14,7 +14,7 @@ git clean -xdf #删除所有未跟踪的文件和目录（同时包含.gitignore
 ### 分支-本地库-远程库代码的统一
 
 ```
-    1. git  checkout dev3.1 
+    1. git checkout dev3.1 
     2. git fetch upstream                           
     3. git rebase upstream/dev3.1    (rebase不成功的话，先暂存修改的代码，再次rebase) 
     4. git push origin dev3.1 (将下载下来远程仓储的代码提交的自己的远程库)
