@@ -1,8 +1,13 @@
+
+友盟更新pod库
+
+## 背景
+
 原来的友盟版本是6.4.2
 
 新的版本更新到6.9.10
 
-pod 分享 SDK
+## 更新pod 分享 SDK
 
 ```
 pod 'UMCCommon'
@@ -13,6 +18,9 @@ pod 'UMCShare/Social/QQ'
 # 集成新浪微博(完整版25.3M)
 pod 'UMCShare/Social/Sina'
 ```
+
+命令：pod install
+
 修改头文件和接口
 
 #import <UMShare/UMShare.h>
@@ -24,11 +32,11 @@ pod 'UMCShare/Social/Sina'
 [UMConfigure initWithAppkey:UMENG_APPKEY channel:@"App Store"]; // required
 
 
-要同时实现微信支付和友盟微信分享
+## 微信支付报错
 
-需要用友盟微信分享的精简版
+要同时实现微信支付和友盟微信分享 需要用友盟微信分享的精简版
 
-pod 'UMengUShare/Social/ReducedWeChat’与微信支付SDK pod ‘WechatOpenSDK’。
+pod 'UMCShare/Social/ReducedWeChat’与微信支付SDK pod ‘WechatOpenSDK’。
 
 
 修改pod
@@ -46,7 +54,8 @@ pod 'UMengUShare/Social/ReducedWeChat’与微信支付SDK pod ‘WechatOpenSDK�
     pod 'UMCShare/Social/Sina'
 
 ```
-## 
+##  友盟UMCCommon和 UMengAnalytics 文件冲突`duplicate symbols for architecture arm64`
+
 做友盟分享的时候集成了UMCCommon和UMCShare，然后再做友盟统计集成了UMengAnalytics此时友盟 UMCCommon 里面和 UMengAnalytics 里面包含了同样的.o 文件，报错如下错误：
 
 经过大量查找博客，才发现是新老库冲突引发的这个问题。
