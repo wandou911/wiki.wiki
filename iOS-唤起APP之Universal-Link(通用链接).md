@@ -69,7 +69,7 @@ Xcode 11.0以下版本
             },
             {
                 "appID": "ABCD1234.com.apple.wwdc",
-                "paths": [ "*" ]
+                "paths": [ "/app/*" ]
             }
         ]
     }
