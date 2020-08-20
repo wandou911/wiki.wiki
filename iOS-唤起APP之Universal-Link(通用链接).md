@@ -87,6 +87,8 @@ Xcode 11.0以下版本
 
 上传该文件到你的域名所对应的根目录或者.well-known目录下，这是为了苹果能获取到你上传的文件。上传完后,自己先访问一下,看看是否能够获取到，当你在浏览器中输入这个文件链接后，应该是直接下载apple-app-site-association文件。
 
+www.youdomain.com/apple-app-site-association
+
 6 我们需要在工程里的实现AppDelegate里对应的方法：
 
 点击某个链接，直接可以进我们的app了，但是我们的目的是要能够获取到用户进来的链接，根据链接来展示给用户相应的内容。
