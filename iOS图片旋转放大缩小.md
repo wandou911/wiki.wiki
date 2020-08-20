@@ -159,3 +159,9 @@
 }
 @end
 ```
+
+#### 参考链接
+
+1 [iOS中UIView 的旋转与缩放以及同时应用两种效果](https://www.jianshu.com/p/2ad2d850abed)
+
+2 [解决iOS imageView 缩放和旋转不灵敏问题](https://juejin.im/post/6844903555959111694)
