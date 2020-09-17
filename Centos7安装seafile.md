@@ -58,9 +58,61 @@ CentOS 7 (64bit):
 
 ## Docker安装
 
+因为 Seafile v7.x.x 容器是通过 docker-compose 命令运行的，所以您应该先在服务器上安装该命令。
+
+
+### 安装docker
+
+```
+yum -y install epel-release
+yum install -y yum-utils device-mapper-persistent-data lvm2
+yum-config-manager --add-repo http://mirrors.aliyun.com/docker-ce/linux/centos/docker-ce.repo
+yum list docker-ce --showduplicates | sort -r
+yum install docker-ce-19.03.9
+```
+
+### 安装 docker-compose
+
+```
+yum install -y epel-release
+yum install -y docker-compose 
+```
+
+### 启动docker
+
+```
+systemctl daemon-reload
+service docker restart
+service docker status (should see active (running))
+docker run hello-world
+```
+
+### 下载并修改 docker-compose.yml
+
+下载 docker-compose.yml 示例文件到您的服务器上，然后根据您的实际环境修改该文件。尤其是以下几项配置：
+
+MySQL root 用户的密码 (MYSQL_ROOT_PASSWORD and DB_ROOT_PASSWD)
+持久化存储 MySQL 数据的 volumes 目录 (volumes)
+持久化存储 Seafile 数据的 volumes 目录 (volumes)
+
+### 启动 Seafile 服务
+
+执行以下命令启动 Seafile 服务
+
+`docker-compose up -d`
+
+需要等待几分钟，等容器首次启动时的初始化操作完成后，您就可以在浏览器上访问http://seafile.example.com 来打开 Seafile 主页。
+
+注意：您应该在 docker-compose.yml 文件所在的目下执行以上命令。
+
 #### 参考链接
 
 1 [seafile 6.2.5升级到6.3.2 seahub.sh启动不了](https://bbs.seafile.com/t/topic/12328)
 
 2 [Seafile Server 7.1.3避坑：解决依赖关系](https://my.oschina.net/inpool/blog/3217189)
 
+3 [用Docker部署Seafile.md](https://docs.seafile.com/published/seafile-manual-cn/docker/用Docker部署Seafile.md)
+
+4 [centos7安装docker和docker-compose](https://www.cnblogs.com/eternityz/p/13264980.html)
+
+5 [centos7安装docker，安装seafile部署私有云盘](https://blog.csdn.net/qq_41074373/article/details/108239783)
