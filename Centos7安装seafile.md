@@ -92,7 +92,7 @@ docker run hello-world
 
 ### 下载并修改 docker-compose.yml
 
-下载 docker-compose.yml 示例文件到您的服务器上，然后根据您的实际环境修改该文件。尤其是以下几项配置：
+下载 [docker-compose.yml](https://docs.seafile.com/d/cb1d3f97106847abbf31/files/?p=/docker/docker-compose.yml) 示例文件到您的服务器上，然后根据您的实际环境修改该文件。尤其是以下几项配置：
 
 MySQL root 用户的密码 (MYSQL_ROOT_PASSWORD and DB_ROOT_PASSWD)
 持久化存储 MySQL 数据的 volumes 目录 (volumes)
