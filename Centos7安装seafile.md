@@ -1,6 +1,10 @@
-## 脚本安装[安装脚本](https://github.com/haiwen/seafile-server-installer-cn)
+## 方法一：脚本安装
+
+[安装脚本](https://github.com/haiwen/seafile-server-installer-cn)
 
 ### 安装python3
+
+[安装python3环境](https://www.cnblogs.com/anxminise/p/9650206.html)
 
 CentOS 7 (64bit):
 
@@ -53,10 +57,9 @@ CentOS 7 (64bit):
 
 `bash seafile-server-centos-7-amd64-http 6.0.13`
 
-[安装python3环境](https://www.cnblogs.com/anxminise/p/9650206.html)
 
 
-## Docker安装
+## 方法二：Docker安装
 
 因为 Seafile v7.x.x 容器是通过 docker-compose 命令运行的，所以您应该先在服务器上安装该命令。
 
