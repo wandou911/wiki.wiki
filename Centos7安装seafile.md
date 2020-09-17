@@ -108,6 +108,32 @@ MySQL root 用户的密码 (MYSQL_ROOT_PASSWORD and DB_ROOT_PASSWD)
 
 注意：您应该在 docker-compose.yml 文件所在的目下执行以上命令。
 
+问题查看
+
+如果在使用的过程中出现问题，我们可以查看docker logs、docker exec信息来查看错误原因。
+```
+docker logs -f seafile
+#或者
+docker exec -it seafile bash
+```
+
+# 停止所有服务（停止所有docker）
+
+`docker-compose stop`
+
+# 重启所有服务(重启所有docker)
+
+`docker-compose restart`
+
+清空命令：
+
+```
+docker kill $(docker ps -aq)
+docker rm $(docker ps -aq)
+docker rmi $(docker images -q)
+docker volume rm $(docker volume ls -q)
+```
+
 #### 参考链接
 
 1 [seafile 6.2.5升级到6.3.2 seahub.sh启动不了](https://bbs.seafile.com/t/topic/12328)
@@ -119,3 +145,6 @@ MySQL root 用户的密码 (MYSQL_ROOT_PASSWORD and DB_ROOT_PASSWD)
 4 [centos7安装docker和docker-compose](https://www.cnblogs.com/eternityz/p/13264980.html)
 
 5 [centos7安装docker，安装seafile部署私有云盘](https://blog.csdn.net/qq_41074373/article/details/108239783)
+
+6 [使用Docker安装Seafile云盘专业版，并配置域名及SSL证书](https://www.moerats.com/archives/685/)
+
