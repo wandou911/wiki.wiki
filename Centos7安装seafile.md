@@ -62,5 +62,5 @@ CentOS 7 (64bit):
 
 1 [seafile 6.2.5升级到6.3.2 seahub.sh启动不了](https://bbs.seafile.com/t/topic/12328)
 
-2 [Seafile Server 7.1.3避坑：解决依赖关系]()
+2 [Seafile Server 7.1.3避坑：解决依赖关系](https://my.oschina.net/inpool/blog/3217189)
 
