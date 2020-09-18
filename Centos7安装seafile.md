@@ -169,12 +169,13 @@ FILE_SERVER_ROOT = "http://yourdomain.com/seafhttp"#yourdomain.com改为自己�
 
 ### docker-compose 常用命令
 
-命令｜	解释
-docker-compose up｜	前台运行容器
-docker-compose up -d｜	后台运行容器
-docker-compose start｜	启动容器
-docker-compose stop｜	停止当前容器
-docker-compose down｜	停止并移除容器
+|命令｜	解释|
+|:-:|:-:|
+|docker-compose up｜	前台运行容器|
+|docker-compose up -d｜	后台运行容器|
+|docker-compose start｜	启动容器|
+|docker-compose stop｜	停止当前容器|
+|docker-compose down｜	停止并移除容器|
 
 #### 参考链接
 
