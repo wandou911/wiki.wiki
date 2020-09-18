@@ -134,6 +134,14 @@ docker rmi $(docker images -q)
 docker volume rm $(docker volume ls -q)
 ```
 
+### seafile 配置
+
+`Seahub` 是 `Seafile` 服务器的网站界面. `SeafServer` 用来处理浏览器端文件的上传与下载. 默认情况下, 它在 8082 端口上监听 HTTP 请求
+而平时我们访问IP地址或域名的时候都不喜欢带端口号进入访问，故使用`nginx`来做反向代理
+
+/opt/seafile-data/nginx/conf/seafile.nginx.conf监听本地80端口，然后反向代理至8000-seahub，8082-seafhttp，8080-seafdav
+
+
 ### 问题描述
 
 #### 浏览器无法上传 网络错误 [docker部署seafile](https://blog.csdn.net/u014113686/article/details/85267107)
