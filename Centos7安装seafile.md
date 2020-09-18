@@ -117,11 +117,11 @@ docker logs -f seafile
 docker exec -it seafile bash
 ```
 
-# 停止所有服务（停止所有docker）
+### 停止所有服务（停止所有docker）
 
 `docker-compose stop`
 
-# 重启所有服务(重启所有docker)
+### 重启所有服务(重启所有docker)
 
 `docker-compose restart`
 
@@ -132,6 +132,27 @@ docker kill $(docker ps -aq)
 docker rm $(docker ps -aq)
 docker rmi $(docker images -q)
 docker volume rm $(docker volume ls -q)
+```
+
+### 问题描述
+
+#### 浏览器无法上传 网络错误 [docker部署seafile](https://blog.csdn.net/u014113686/article/details/85267107)
+
+更改 /opt/seafile-data/seafile/conf 下的ccnet.conf和seahub_settings.py配置文件
+
+ccnet.conf
+
+```
+[General]
+#SERVICE_URL = http://seafile.example.com:8000
+SERVICE_URL = http://yourdomain.com:8000#yourdomain.com改为自己的域名
+```
+seahub_settings.py
+
+```
+COMPRESS_CACHE_BACKEND = 'locmem'
+TIME_ZONE = 'Etc/UTC'
+FILE_SERVER_ROOT = "http://yourdomain.com/seafhttp"#yourdomain.com改为自己的域名
 ```
 
 #### 参考链接
