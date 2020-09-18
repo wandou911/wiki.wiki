@@ -140,20 +140,24 @@ docker volume rm $(docker volume ls -q)
 
 更改 /opt/seafile-data/seafile/conf 下的ccnet.conf和seahub_settings.py配置文件
 
-ccnet.conf
+ccnet.conf SERVICE_URL
 
 ```
 [General]
 #SERVICE_URL = http://seafile.example.com:8000
 SERVICE_URL = http://yourdomain.com:8000#yourdomain.com改为自己的域名
 ```
-seahub_settings.py
+seahub_settings.py FILE_SERVER_ROOT
 
 ```
 COMPRESS_CACHE_BACKEND = 'locmem'
 TIME_ZONE = 'Etc/UTC'
 FILE_SERVER_ROOT = "http://yourdomain.com/seafhttp"#yourdomain.com改为自己的域名
 ```
+
+重启seafile服务
+
+`docker-compose restart`
 
 #### 参考链接
 
