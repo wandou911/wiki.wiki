@@ -44,6 +44,21 @@ server {
 }
 ```
 
+### 修改系统设置 
+
+登陆系统 进入系统设置页面
+
+修改相关配置以使用 https
+
+
+因为你想使用 https 而非 http,设置中SERVICE_URL字段的值:
+
+```
+SERVICE_URL = https://www.yourdomain.com
+
+FILE_SERVER_ROOT = 'https://www.yourdomain.com/seafhttp'
+```
+
 #### 参考链接
 
 1 [Let's Encrypt 使用教程，免费的SSL证书，让你的网站拥抱 HTTPS](https://diamondfsd.com/lets-encrytp-hand-https/)
