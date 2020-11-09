@@ -17,12 +17,12 @@ CentOS 8 (64bit):
 ```
 wget https://raw.githubusercontent.com/haiwen/seafile-server-installer-cn/master/seafile-server-7.1-centos-amd64-http
 ```
-### 运行安装脚本并指定要安装的版本 (例如 7.1.0)
+### 运行安装脚本并指定要安装的版本 (例如 7.1.5)
 
 CentOS 8 (64bit):
 
 ```
-bash seafile-server-7.1-centos-amd64-http 7.1.0
+bash seafile-server-7.1-centos-amd64-http 7.1.5
 ```
 
 脚本会让您选择要安装的版本, 按照提示进行选择即可:
