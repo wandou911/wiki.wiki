@@ -13,21 +13,23 @@ yum install python36-devel
 ### 获取安装脚本
 
 CentOS 8 (64bit):
+
 ```
-wget https://raw.githubusercontent.com/haiwen/seafile-server-installer-cn/master/seafile-server-7.1-centos-amd64-http`
+wget https://raw.githubusercontent.com/haiwen/seafile-server-installer-cn/master/seafile-server-7.1-centos-amd64-http
 ```
 ### 运行安装脚本并指定要安装的版本 (例如 7.1.0)
 
 CentOS 8 (64bit):
+
 ```
 bash seafile-server-7.1-centos-amd64-http 7.1.0
 ```
 
 脚本会让您选择要安装的版本, 按照提示进行选择即可:
 
-如果要安装专业版, 需要先将下载好的专业版的包 seafile-pro-server_6.0.13_x86-64.tar.gz 放到 /opt/ 目录下
+* 如果要安装专业版, 需要先将下载好的专业版的包 seafile-pro-server_6.0.13_x86-64.tar.gz 放到 /opt/ 目录下
 
-如果是安装开源版，安装脚本在执行过程中会检查 /opt目录下是否有指定版本号的安装包，如果存在则会安装此包，否则会从 Seafile 网站下载。所以，为了避免因下载失败而导致安装中断，您可以提前下载好安装包放到/opt/目录下。
+* 如果是安装开源版，安装脚本在执行过程中会检查 /opt目录下是否有指定版本号的安装包，如果存在则会安装此包，否则会从 Seafile 网站下载。所以，为了避免因下载失败而导致安装中断，您可以提前下载好安装包放到/opt/目录下。
 
 该脚本运行完后会在命令行中打印配置信息和管理员账号密码，请仔细阅读。(您也可以查看安装日志/opt/seafile/aio_seafile-server.log)，MySQL 的 root 用户密码存储在 /root/.my.cnf 中；MySQL 的 seafile 用户密码存储在 /opt/seafile.my.cnf 中。
 
@@ -48,6 +50,7 @@ SERVICE_URL: http://www.myseafile.com
 
 FILE_SERVER_ROOT: 'http://www.myseafile.com/seafhttp'
 ```
+
 现在您可以退出管理员界面，并进行基本的测试。关于服务器的配置选项介绍和日常运维可以参考 https://cloud.seafile.com/published/seafile-manual-cn/config/README.md
 
 ### 如果安装脚本出错
@@ -60,7 +63,8 @@ FILE_SERVER_ROOT: 'http://www.myseafile.com/seafhttp'
 
 
 CentOS 7/8:
-``
+
+```
 systemctl stop seafile
 systemctl stop seahub
 
@@ -86,13 +90,13 @@ vi /opt/seafile/seafile-server-7.1.0/seahub/seahub/repo_api_tokens/models.py
 #找到from _sha1 import sha1 替换为 import hashlib
 ```
 
-#### [启动报错 开启调试启动模式 排查问题](https://my.oschina.net/tyleratsh/blog/1934689)
+#### 问题2[启动报错 开启调试启动模式 排查问题](https://my.oschina.net/tyleratsh/blog/1934689)
 
 seahub 服务提供一种类似于 debug 的启动方式，可详细展现 seahub 服务启动的过程，方法是在 seafile server 部署路径下执行如下命令：
 
 `./seahub.sh start-fastcgi`
 
-#### 3 [网页可以打开，但是不能上传下载文件 报 网络错误](https://bbs.seafile.com/t/topic/3066/3)
+#### 问题3[网页可以打开，但是不能上传下载文件 报 网络错误](https://bbs.seafile.com/t/topic/3066/3)
 
 进入设置 配置 “SERVICE_URL” 和 “FILE_SERVER_ROOT” 为公网ip或者域名
 
