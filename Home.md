@@ -4,3 +4,9 @@
 
 [iOS中深浅拷贝-为什么NSString使用copy](https://www.jianshu.com/p/eda4957735ee)
 
+### Seafile
+
+[Seafile服务器手册](https://github.com/wandou911/wiki/wiki/Seafile服务器手册中文版)
+[CentOS7安装Seafile](https://github.com/wandou911/wiki/wiki/Centos7安装seafile)
+[CentOS8安装Seafile](https://github.com/wandou911/wiki/wiki/Centos8安装seafile7.x)
+[Seafile开启Https](https://github.com/wandou911/wiki/wiki/seafile开启https)
