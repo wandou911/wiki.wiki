@@ -4,6 +4,12 @@
 
 [iOS中深浅拷贝-为什么NSString使用copy](https://www.jianshu.com/p/eda4957735ee)
 
+### Git使用
+
+* [Git常用命令](https://github.com/wandou911/wiki/wiki/Git-常用命令)
+* [Git创建新分支](https://github.com/wandou911/wiki/wiki/Git创建新的分支)
+* [Git重命名分支](https://github.com/wandou911/wiki/wiki/Git分支重命名)
+
 ### Seafile
 
 * [Seafile服务器手册](https://github.com/wandou911/wiki/wiki/Seafile服务器手册中文版)
