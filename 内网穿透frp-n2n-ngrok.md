@@ -1,4 +1,4 @@
-### NGROK内网穿透
+### [NGROK内网穿透](https://ngrok.com)
 
 ngrok使用方法：
 1、下载: ngrok客户端
@@ -56,6 +56,9 @@ n2n可以使非同一局域网的两台或多台客户端组建成一个新的�
 本站仅搭建超级节点V1版和V2版 
 N2N_V1超级节点：n2n.lu8.win:10082
 N2N_V2超级节点：n2n.lu8.win:10086
+
+
+### [NPS内网穿透](https://github.com/ehang-io/nps)
 
 ### 参考链接
 
