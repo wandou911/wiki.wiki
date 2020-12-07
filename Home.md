@@ -9,6 +9,7 @@
 * [Git常用命令](https://github.com/wandou911/wiki/wiki/Git-常用命令)
 * [Git创建新分支](https://github.com/wandou911/wiki/wiki/Git创建新的分支)
 * [Git重命名分支](https://github.com/wandou911/wiki/wiki/Git分支重命名)
+* [Git合并分支](https://github.com/wandou911/wiki/wiki/Git-merge用法)
 
 ### Seafile
 
