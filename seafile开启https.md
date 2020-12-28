@@ -47,7 +47,7 @@ server {
 重启nginx
 
 ```
-service nginx stop
+service nginx start
 ```
 
 现在访问 www.yourdoamin.com 应该自动跳转到https
