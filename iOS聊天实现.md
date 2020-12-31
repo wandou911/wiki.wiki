@@ -1,29 +1,27 @@
-## iOS聊天实现
+# iOS聊天实现
 
-### 接入完整的系统
+## 接入完整的系统
 
 腾讯 融云
+## 自己实现
 
-### 自己实现
-
-#### 聊天协议
+### 聊天协议
 
 WebSocket XMPP
 
-Facebook 封装的WebSocket框架 
+* Facebook 封装的WebSocket框架 
 
 [SocketRocket](https://github.com/facebookarchive/SocketRocket)
 
-
-封装Facebook的SocketRocket，实现每个send消息成功失败回调，连接超时，send超时。
+* 封装Facebook的SocketRocket，实现每个send消息成功失败回调，连接超时，send超时。
 
 [MFWebSocket](https://github.com/MeetFutureOrg/MFWebSocket)
 
-iOS 基于SRWebSocket的聊天室客户端
+* iOS 基于SRWebSocket的聊天室客户端
 
 [SRWebSocketChat](https://github.com/Quxiaolei/SRWebSocketChat)
 
-#### 聊天UI
+### 聊天UI
 
 * 美洽开源的聊天界面
 
