@@ -6,7 +6,7 @@
 
 Objective-C调用Swift时不须要桥接头文件，而是须要Xcode生成的头文件。这种文件由Xcode生成，不须要我们维护，对于开发者也是不可见的。例如以下图所看到的，它能够将Swift中的类暴露给Objective-C，它的命名是：<project名>-Swift.h。我们须要将该头文件引入到Objective-C文件里，并且Swift中的类须要声明为@objc。
 
-![](http://img.blog.csdn.net/2014081716551542
+![](http://img.blog.csdn.net/2014081716551542)
 
 创建Swift类 SwiftLan.swift
 
