@@ -22,7 +22,7 @@ UIApplicationSceneManifest 下的
 <key>UISceneStoryboardFile</key>
 <string>Main</string>
 
-``
+```
 
 ![](https://upload-images.jianshu.io/upload_images/1396765-fe0ffa96a00aba09.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/1200)
 
