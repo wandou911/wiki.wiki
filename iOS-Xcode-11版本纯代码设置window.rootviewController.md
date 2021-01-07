@@ -13,7 +13,16 @@ Xcode 11发布之后，新建iOS项目工程时，会有很多变化，最大的
 AppDelegate中通过application(_:configurationForConnecting:options)返回一个UISceneConfiguration实例
 完成启动后，控制权被交接给 SceneDelegate，它的 scene(_:willConnectTo:options:)将会被调用，
 
-* 删除info.plist中的如下代码
+* 删除info.plist中的如下两项
+
+```
+Main storyboard file base name
+
+UIApplicationSceneManifest 下的
+<key>UISceneStoryboardFile</key>
+<string>Main</string>
+
+``
 
 ![](https://upload-images.jianshu.io/upload_images/1396765-fe0ffa96a00aba09.jpg?imageMogr2/auto-orient/strip|imageView2/2/w/1200)
 
