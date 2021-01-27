@@ -2,9 +2,9 @@
 
 1.打开终端，cd进入到项目文件夹
 
-2.终端输入touch .gitignore，创建忽略文件
+2.终端输入`touch .gitignore`，创建忽略文件
 
-3.终端输入open .gitignore，打开忽略文件
+3.终端输入`open .gitignore`，打开忽略文件
 
 4.在打开的文件中输入：
 
