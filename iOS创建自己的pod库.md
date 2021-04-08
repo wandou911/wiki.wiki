@@ -143,6 +143,8 @@ yellow@jiangchongdeMacBook-Pro  ~/Desktop/JCNetworking$ git push origin 0.1.0
 项目的podfile如下：
 
 ```
+source 'https://github.com/CocoaPods/Specs.git'
+
 target 'TestSDK' do
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
