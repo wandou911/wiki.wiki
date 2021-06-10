@@ -11,6 +11,27 @@ git clean -xdf #删除所有未跟踪的文件和目录（同时包含.gitignore
 
 ```
 
+### 查看分支
+
+```
+git branch -a #查看所有分支
+
+git branch -r #查看远程分支
+
+git fetch origin dev5.5 #拉取远程分支dev5.5
+
+git checkout -b dev(本地分支名称) origin/dev(远程分支名称)#在本地创建分支dev并切换到该分支
+```
+
+### 删除分支
+
+```
+git branch -d [branchname] #删除本地已合并的分支
+
+git push origin --delete [branchname] #删除远程分支
+```
+
+
 ### 分支-本地库-远程库代码的统一
 
 ```
