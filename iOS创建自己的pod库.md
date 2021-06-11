@@ -215,8 +215,28 @@ yellow@jiangchongdeMacBook-Pro  ~/Desktop/JCNetworking$ pod trunk push JCNetw
 ```
 上传成功之后可以直接使用 pod 'JCNetworking'进行引用，而不需要添加git链接。
 
+### 创建私有库遇到的问题
 
+校验sepc可用性时，执行以下命令：
+
+```
+pod sepc lint 文件名.podspec
+
+```
+
+报错 ：- ERROR | [iOS] unknown: Encountered an unknown error (Unable to find a specification for `XSLKeyChainCache (~> 0.1.0)`
+
+原因： 校验podspec文件时会到远程podspec库查找相关依赖，默认只会到官方specs库校验，此时需要指定远程specs库去校验。
+
+解决：指定pod spec文件校验地址
+
+```
+pod sepc lint 文件名.podspec --sources='http://[privateLibName]/cocoaspecs.git,https://github.com/CocoaPods/Specs.git'
+
+```
 #### 参考链接
 
 1 [iOS创建自己的pod库](https://www.jianshu.com/p/1dabeb10c33a)
+
+2 [CocoaPods私有库创建遇到的问题](https://blog.csdn.net/andanlan/article/details/50515434)
 
