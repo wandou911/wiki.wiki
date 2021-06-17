@@ -22,4 +22,4 @@
 
 ### 画屏问题记录
 
-* [画屏问题记录]（）
+* [画屏问题记录](https://github.com/wandou911/wiki/wiki/画屏报错记录)
