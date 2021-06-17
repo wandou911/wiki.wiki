@@ -18,3 +18,8 @@
 * [Seafile部署CentOS7](https://github.com/wandou911/wiki/wiki/Centos7安装seafile)
 * [Seafile部署CentOS8](https://github.com/wandou911/wiki/wiki/Centos8安装seafile7.x)
 * [Seafile开启Https](https://github.com/wandou911/wiki/wiki/seafile开启https)
+
+
+### 画屏问题记录
+
+* [画屏问题记录]（）
