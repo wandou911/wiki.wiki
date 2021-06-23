@@ -23,3 +23,7 @@
 ### 画屏问题记录
 
 * [画屏问题记录](https://github.com/wandou911/wiki/wiki/画屏报错记录)
+
+* [腾讯bugly符号表配置（手动）](https://www.jianshu.com/p/400c933750dd)
+
+* [Bugly iOS 符号表配置](https://bugly.qq.com/docs/user-guide/symbol-configuration-ios/?v=20210622094044)
