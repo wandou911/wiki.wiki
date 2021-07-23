@@ -10,7 +10,7 @@ iOS上传Bugly符号表
 解决方案：
 
 * 配置java jdk版本为1.8
-* 重新上传
+* 上传Bugly符号表
 
 ### 配置java jdk版本为1.8
 
@@ -74,7 +74,7 @@ jdk的真实主目录如下：
 终端输入：`java -version`,正确显示java版本号算安装成功~
 
 
-### 上传bugly
+### 上传Bugly符号表
 
 * 下载上传工具
 
@@ -82,7 +82,7 @@ jdk的真实主目录如下：
 
 #### 下载工具[https://bugly.qq.com/v2/downloads]
 
-[下载地址](https://bugly.qq.com/v2/sdk?id=d796e9d7-0423-422f-9eb9-63b6e16ef4f9)
+[下载地址：https://bugly.qq.com/v2/sdk?id=d796e9d7-0423-422f-9eb9-63b6e16ef4f9](https://bugly.qq.com/v2/sdk?id=d796e9d7-0423-422f-9eb9-63b6e16ef4f9)
 
 #### 上传符号表
 
@@ -94,7 +94,9 @@ jdk的真实主目录如下：
 
 上传指令
 
-`java -jar buglyqq-upload-symbol.jar -appid 64251430a0 -appkey bea7842c-c823-42ac-9b12-a30ae278c220 -bundleid A4059292149290 -version 5.3.3.25 -platform IOS -inputSymbol /Users/xiadalu/Desktop/dSYMs`
+```
+java -jar buglyqq-upload-symbol.jar -appid 64251430a0 -appkey bea7842c-c823-42ac-9b12-a30ae278c220 -bundleid A4059292149290 -version 5.3.3.25 -platform IOS -inputSymbol /Users/xiadalu/Desktop/dSYMs
+```
 
 指令参数介绍：
 
@@ -102,13 +104,13 @@ jdk的真实主目录如下：
 
 -appkey 在bugly.qq.com上产品对应的appkey
 
-bundleid：app内的bundleid
+-bundleid app内的bundleid
 
 -version App版本号 版本号+build编译号组成。如Version：5.3.3 Build：25，那版本号是：5.3.3.25
 
--platform平台类型 ： IOS （注意大小写要正确）
+-platform 平台类型 ： IOS （注意大小写要正确）
 
--inputSymbol原始符号表[dsym]所在文件夹目录地址。
+-inputSymbol 原始符号表[dsym]所在文件夹目录地址。
 
 看到200则表示上传成功，否则会看到错误日志信息
 
