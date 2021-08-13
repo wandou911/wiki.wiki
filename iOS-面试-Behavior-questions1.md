@@ -78,4 +78,4 @@ Answer: There is no perfect answer to this question. Most of the time, With this
 
 #### 参考链接
 
-1 []()
+1 [General Interview Questions and their Answers for Tech Jobs](https://ayedot.com/119/MiniBlog/General-Interview-Questions-and-their-Answers-for-Tech-Jobs)
