@@ -4,6 +4,12 @@
 
 [iOS中深浅拷贝-为什么NSString使用copy](https://www.jianshu.com/p/eda4957735ee)
 
+### Swift
+
+* [Swift 5 通过在SceneDelegate里面改变rootViewController](https://www.jianshu.com/p/5ba2327a562e?utm_campaign=shakespeare)
+* [swift TabbarController基本操作](https://juejin.cn/post/6875606183588134925)
+
+
 ### Git使用
 
 * [Git常用命令](https://github.com/wandou911/wiki/wiki/Git-常用命令)
