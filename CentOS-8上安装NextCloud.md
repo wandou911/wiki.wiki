@@ -387,7 +387,7 @@ wget https://download.nextcloud.com/server/installer/setup-nextcloud.php
 
 安装前 可以先用web php安装器 检查一下安装环境 然后使用源码安装
 
-安装失败 查看日志 `tail -f /var/nginx.log/error.log`
+安装失败 查看日志 `tail -f /var/log/nginx/error.log`
 
 
 #### 参考链接 
