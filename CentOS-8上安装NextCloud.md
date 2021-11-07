@@ -249,7 +249,11 @@ access_log off;
 
 运行以下命令以安装NextCloud所需或推荐的PHP模块：
 
-`yum install php-imagick php-common php-gd php-json php-curl php-zip php-xml php-mbstring php-bz2 php-intl`
+```
+yum install php-common php-gd php-json php-curl php-zip php-xml php-mbstring php-bz2 php-intl
+
+yum install php-imagick
+```
 
 我们还需要告诉SELinux允许PHP-FPM使用execmem：
 
