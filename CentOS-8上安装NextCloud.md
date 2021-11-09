@@ -1,4 +1,4 @@
-本文介绍使用LEMP Stack即Nginx在RHEL 8、CentOS 8服务器上安装NextCloud的方法，需要有root权限。要完成本文，请先在RHEL 8上安装LEMP，参考在RHEL 8/CentOS 8上安装LEMP（Nginx、MariaDB、PHP7.2）的方法。
+本文介绍使用LEMP Stack即Nginx在RHEL 8、CentOS 8服务器上安装NextCloud的方法，需要有root权限。要完成本文，请先在RHEL 8上安装LEMP，参考[在RHEL 8/CentOS 8上安装LEMP（Nginx、MariaDB、PHP7.2）的方法](https://github.com/wandou911/wiki/wiki/CentOS-8%E4%B8%8A%E5%AE%89%E8%A3%85LEMP%EF%BC%88Nginx%E3%80%81MariaDB%E3%80%81PHP7.2%EF%BC%89)。
 
  
 ## 源码安装
