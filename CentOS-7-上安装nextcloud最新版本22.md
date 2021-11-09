@@ -179,7 +179,7 @@ fastcgi_param front_controller_active true;
 #fastcgi_pass unix:/run/php-fpm/www.sock;
 #fastcgi_pass  unix:/var/opt/remi/php74/run/php-fpm/www.sock;
 # 和/etc/opt/remi/php74/php-fpm.d/www.conf 中listen相对应
-fastcgi_pass 127.0.0.1:9000 
+fastcgi_pass 127.0.0.1:9000; 
 
 fastcgi_intercept_errors on;
 
