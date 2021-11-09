@@ -50,6 +50,8 @@ systemctl restart nginx
 
 现在可以公开访问Nginx网页了 浏览器输入:`your-ip-address` 就可以看到nginx页面
 
+出现welcome to centos 或者welcome to nginx 欢迎页都是正常的 说明nginx已安装
+
 最后，我们需要将用户nginx作为web目录的所有者，默认情况下，它由root用户拥有：
 
 `chown nginx:nginx /usr/share/nginx/html -R`
