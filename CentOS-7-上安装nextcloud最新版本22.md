@@ -1,6 +1,6 @@
 本文介绍使用LEMP Stack即Nginx在RHEL 7、CentOS 7服务器上安装NextCloud的方法，需要有root权限。要完成本文，请先在RHEL 7上安装LEMP，参考[在RHEL 7/CentOS 7上安装LEMP（Nginx、MariaDB、PHP7.4）的方法]()。
 
-## 源码安装
+## 方法一 源码安装
 
 一、在RHEL 7服务器上下载及安装NextCloud
 
@@ -253,7 +253,7 @@ access_log off;
 
 运行以下命令以安装NextCloud所需或推荐的PHP模块：
 
-已安装过
+前面已安装过
 
 我们还需要告诉SELinux允许PHP-FPM使用execmem：
 
@@ -309,7 +309,7 @@ chown root:nginx /var/lib/php/wsdlcache/
 
 现在应该成功加载NextCloud安装向导
 
-## web php安装
+## 方法二 web php方式安装
 
 进入nginx目录 下载web安装器
 
@@ -323,12 +323,12 @@ chown root:nginx /var/lib/php/wsdlcache/
 
 浏览输入：`nextcloud.your-domain.com or your-ip/setup-nextcloud.php`
 
-开始检查安装环境 进行安装
+开始检查安装环境 进行安装 安装完成后 自动进入登录页面
 
 
 ## 启用HTTPS
 
-### 安装 Let’s Encrypt
+#### 安装 Let’s Encrypt
 
 `yum install -y epel-release`
 
@@ -341,7 +341,7 @@ pip install requests urllib3 pyOpenSSL --force --upgrade
 pip install --upgrade --force-reinstall 'requests==2.6.0'
 ```
 
-### 使用 Let’s Encrypt 获取证书
+#### 使用 Let’s Encrypt 获取证书
 
 Let's Encrypt在验证的过程中会占用443端口，所以需要暂时关闭nginx以释放端口。
 
@@ -363,7 +363,7 @@ Problem binding to port 80: Could not bind to IPv4 or IPv6.
 
 安装完毕后，输入 `service nginx start`，重启 nginx 服务。
 
-### 证书到期后更新证书
+#### 证书到期后更新证书
 
 证书有效期为90天 到期前可以更新证书
 
@@ -403,9 +403,9 @@ nginx
 
 `crontab -l`
 
-### 使用证书
+#### 使用证书
 
-修改 nginx的配置文件 
+修改 nginx的配置文件 nextcloud.conf
 
 `vi /etc/nginx/conf.d/nextcloud.conf`
 
