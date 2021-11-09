@@ -40,7 +40,7 @@ systemctl restart nginx
 
 如果想稍后在Nginx上启用HTTPS，那么还需要打开端口443：
 
-`firewall-cmd --permanent --zone=public --add-service=https``
+`firewall-cmd --permanent --zone=public --add-service=https`
 
 --permanent选项将使此防火墙规则在系统重新启动后保持不变，接下来，重新加载防火墙守护程序以使更改生效：
 
@@ -128,24 +128,38 @@ yum install -y php74-php-fpm php74-php-cli php74-php-bcmath php74-php-gd php74-p
 
 
 3 查看PHP版本号
+
 `php74 -v`
+
 要直接用php -v;需要先做一个软链接
 
 `ln -s /opt/remi/php74/root/usr/bin/php /usr/bin/php`
 
 
-4 PHP7.4配置文件的路径 `/etc/opt/remi/php74/php.ini`
-`memory_limit = 512M `
+4 PHP7.4 配置文件 
 
-#如果WebServer是nginx而不是apache;修改 `/etc/opt/remi/php74/php-fpm.d/www.conf` 
+打开php-fpm主配置文件 `vi /etc/opt/remi/php74/php.ini`
+
+修改 `memory_limit = 512M `
+
+#如果WebServer是nginx而不是apache;修改php-fpm配置文件 
+
+`vi /etc/opt/remi/php74/php-fpm.d/www.conf` 
+
+找到 
 
 ```
 user = apache
 group = apache
-# 默认是apache& 如果是nginx则想应更改
+
+listen = 127.0.0.1:9000 #php7.2 listen = /run/php-fpm/www.sock
+
+# 默认是apache 更改 nginx
 user = nginx
 group = nginx
 
+#往下 看一下listen
+listen = 127.0.0.1:9000 #不用修改
 ```
 
 重启nginx
@@ -270,41 +284,14 @@ location ~ \.php$ {
 至此，整个安装配置LEMP完成
 
 
-
-centos7下使用wget命令出现 无法在本地验证发行者的权限
-
-yum install -y ca-certificates
-
-
-listen = /run/php-fpm/www.sock
-
-
-listen = 127.0.0.1:9000
-
-
-
-error_log = /var/opt/remi/php74/log/php-fpm/error.log
-
-
-/etc/nginx/conf.d/default.conf
-
-
 #### 参考链接
 
 1 [CentOS 7 上安装 LNMP（LEMP）服务 Linux，Nginx，MySQL，PHP](https://www.linuxidc.com/Linux/2017-05/143867.htm)
 
-1 [CentOS7部署nextcloud最新版本](https://blog.csdn.net/McwoLF/article/details/117222806)
 
 2 [Centos 7 安装PHP7.4 + Nginx + MySQL 配置nginx解析PHP](http://www.maoyingdong.com/centos_install_php7.4_nginx_mysql/)
 
-3 [centos7下使用wget命令出现 无法在本地验证发行者的权限](https://blog.csdn.net/qq_42989565/article/details/81747059)
 
 4 [centos7通过yum安装nginx](https://www.nginx.cn/5972.html)
-
-5 [如何打造自己的云，逃离监视资本主义：Nextcloud 入门](https://www.iyouport.org/如何打造自己的云，逃离监视资本主义：nextcloud-入门/)
-
-6 [Install NextCloud on Ubuntu 18.04 with Nginx (LEMP Stack)](https://www.linuxbabe.com/ubuntu/install-nextcloud-ubuntu-18-04-nginx-lemp)
-
-7 [nextcloud官方服务](https://nextcloud.com/install/#instructions-server)
 
 
