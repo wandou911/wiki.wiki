@@ -17,6 +17,8 @@ enabled=1
 ```
 `:wq` 保存
 
+或者添加CentOS 7 EPEL存储库 `yum install epel-release`
+
 3.yum命令安装nginx
 
 `sudo yum install nginx`
