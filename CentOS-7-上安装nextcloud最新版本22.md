@@ -282,11 +282,11 @@ access_log off;
 nextcloud安装成功 如果登录不上 需要修改这3个目录
 
 ```
-chown root:nginx /var/lib/php/opcache/
+chown root:nginx /var/opt/remi/php74/lib/php/opcache/
 
-chown root:nginx /var/lib/php/session/
+chown root:nginx /var/opt/remi/php74/lib/php/session/
 
-chown root:nginx /var/lib/php/wsdlcache/
+chown root:nginx /var/opt/remi/php74/lib/php/wsdlcache/
 ```
 
 
