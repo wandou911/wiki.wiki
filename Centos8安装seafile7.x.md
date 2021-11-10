@@ -117,6 +117,35 @@ Type 'manage.py help' for usage.
 `/opt/seafile/seafile-server-7.1.5/seahub.sh start`多启动几次
 
 
+#### 问题6 发送注册邮件 
+
+[163发邮件 开启客户端协议，获取授权码](https://note.youdao.com/ynoteshare/index.html?id=f9fef46114fb922b45460f4f55d96853&type=note&_time=1636531748726)
+[第三方 SMTP 服务发送邮件](https://support.websoft9.com/docs/seafile/zh/solution-smtp.html#faq)
+
+编辑 Seafile 配置文件 seahub_settings.py
+
+```
+EMAIL_USE_SSL = True
+EMAIL_HOST = 'smtp.163.com'
+EMAIL_HOST_USER = 'websoft9@163.com'
+EMAIL_HOST_PASSWORD = 'Auth_Code'  //此密码不是邮箱密码，是需要通过163邮箱后台设置去获取的授权码
+EMAIL_PORT = '465'
+DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
+SERVER_EMAIL = EMAIL_HOST_USER
+```
+[如何使用 Gmail SMTP 伺服器發送 SRM 電子郵件](https://kb.synology.com/zh-tw/SRM/tutorial/How_to_use_Gmail_SMTP_server_to_send_emails_for_SRM)
+
+```
+EMAIL_USE_TLS                       = True
+EMAIL_HOST                          = 'smtp.gmail.com'
+EMAIL_HOST_USER                     = 'wa@gmail.com'
+EMAIL_HOST_PASSWORD                 = 'dhmtxfymofgomecq'#应用专用密码
+EMAIL_PORT                          = '587'
+DEFAULT_FROM_EMAIL                  = EMAIL_HOST_USER
+SERVER_EMAIL                        = EMAIL_HOST_USER
+```
+
+需要开启google两步验证 生成应用专用密码
 
 #### 参考链接
 
