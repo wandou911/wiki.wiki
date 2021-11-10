@@ -151,8 +151,8 @@ Type 'manage.py help' for usage.
 ```
 EMAIL_USE_SSL = True
 EMAIL_HOST = 'smtp.163.com'
-EMAIL_HOST_USER = 'websoft9@163.com'
-EMAIL_HOST_PASSWORD = 'Auth_Code'  //此密码不是邮箱密码，是需要通过163邮箱后台设置去获取的授权码
+EMAIL_HOST_USER = 'bangbangzhaofang@163.com'
+EMAIL_HOST_PASSWORD = 'Auth_Code'  //此密码不是邮箱密码，是需要通过163邮箱后台设置去获取的授权码 CBJOCBYHAEVSETMM
 EMAIL_PORT = '465'
 DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
 SERVER_EMAIL = EMAIL_HOST_USER
