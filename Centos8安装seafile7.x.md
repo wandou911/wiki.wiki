@@ -106,8 +106,17 @@ seahub 服务提供一种类似于 debug 的启动方式，可详细展现 seahu
 
 ```
 cd /opt/seafile/seafile-server-7.1.5
-
+./reset-admin.sh 
 ```
+
+#### 问题5 [./seahub.sh start-fastcgi 无法启动](https://www.claudiokuenzler.com/blog/1024/solve-seahub-start-problems-after-seafile-upgrade-6.x-7.x)
+
+Unknown command: 'runfcgi'
+Type 'manage.py help' for usage.
+
+`/opt/seafile/seafile-server-7.1.5/seahub.sh start`多启动几次
+
+
 
 #### 参考链接
 
