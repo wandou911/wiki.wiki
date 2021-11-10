@@ -72,6 +72,29 @@ systemctl start seafile
 systemctl start seahub
 ```
 
+
+查看日志 `tail -f /opt/seafile/logs/seahub.log `
+
+启动： 
+```
+su seafile /opt/seafile/seafile-server-7.1.5/seafile.sh start
+su root /opt/seafile/seafile-server-7.1.5/seahub.sh start
+```
+
+停止：
+
+```
+su seafile /opt/seafile/seafile-server-7.1.5/seafile.sh stop
+su root /opt/seafile/seafile-server-7.1.5/seahub.sh stop
+```
+
+重启：
+
+```
+su seafile /opt/seafile/seafile-server-7.1.5/seafile.sh restart
+su root /opt/seafile/seafile-server-7.1.5/seahub.sh restart
+```
+
 ### 常见问题 
 
 #### 问题1 [ModuleNotFoundError: No module named '_sha1'](https://forum.seafile.com/t/seafile-server-7-1-0-is-ready-for-testing-migrate-to-python-3/10566/81)
@@ -120,6 +143,7 @@ Type 'manage.py help' for usage.
 #### 问题6 发送注册邮件 
 
 [163发邮件 开启客户端协议，获取授权码](https://note.youdao.com/ynoteshare/index.html?id=f9fef46114fb922b45460f4f55d96853&type=note&_time=1636531748726)
+
 [第三方 SMTP 服务发送邮件](https://support.websoft9.com/docs/seafile/zh/solution-smtp.html#faq)
 
 编辑 Seafile 配置文件 seahub_settings.py
