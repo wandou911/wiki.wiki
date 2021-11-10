@@ -146,7 +146,7 @@ Type 'manage.py help' for usage.
 
 [第三方 SMTP 服务发送邮件](https://support.websoft9.com/docs/seafile/zh/solution-smtp.html#faq)
 
-编辑 Seafile 配置文件 seahub_settings.py
+编辑 Seafile 配置文件 vi /opt/seafile/conf/seahub_settings.py
 
 ```
 EMAIL_USE_SSL = True
@@ -157,16 +157,33 @@ EMAIL_PORT = '465'
 DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
 SERVER_EMAIL = EMAIL_HOST_USER
 ```
+
+重启：
+
+```
+su seafile /opt/seafile/seafile-server-7.1.5/seafile.sh restart
+su root /opt/seafile/seafile-server-7.1.5/seahub.sh restart
+```
+
 [如何使用 Gmail SMTP 伺服器發送 SRM 電子郵件](https://kb.synology.com/zh-tw/SRM/tutorial/How_to_use_Gmail_SMTP_server_to_send_emails_for_SRM)
+
+vi /opt/seafile/conf/seahub_settings.py
 
 ```
 EMAIL_USE_TLS                       = True
 EMAIL_HOST                          = 'smtp.gmail.com'
 EMAIL_HOST_USER                     = 'wa@gmail.com'
-EMAIL_HOST_PASSWORD                 = 'dhmtxfymofgomecq'#应用专用密码
+EMAIL_HOST_PASSWORD                 = 'hyqssuzdtijvysnh'#应用专用密码
 EMAIL_PORT                          = '587'
 DEFAULT_FROM_EMAIL                  = EMAIL_HOST_USER
 SERVER_EMAIL                        = EMAIL_HOST_USER
+```
+
+重启：
+
+```
+su seafile /opt/seafile/seafile-server-7.1.5/seafile.sh restart
+su root /opt/seafile/seafile-server-7.1.5/seahub.sh restart
 ```
 
 需要开启google两步验证 生成应用专用密码
