@@ -102,6 +102,13 @@ seahub 服务提供一种类似于 debug 的启动方式，可详细展现 seahu
 
 如果用内网ip只能内网上传下载
 
+#### 问题4 忘记密码或者重置密码
+
+```
+cd /opt/seafile/seafile-server-7.1.5
+
+```
+
 #### 参考链接
 
 1 [Seafile 安装脚本](https://github.com/haiwen/seafile-server-installer-cn)
