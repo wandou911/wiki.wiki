@@ -1,4 +1,4 @@
-## CENTOS8.2安装PYTHON3.7
+## CentOS8安装Python3.7
 
 1、执行以下命令，更新yum源。
 
