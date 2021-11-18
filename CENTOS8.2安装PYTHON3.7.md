@@ -52,7 +52,7 @@ pip3 -V
 
 如果没成功 配置路径
 
-### 将python库的路径写到/etc/ld.so.conf配置中
+9、将python库的路径写到/etc/ld.so.conf配置中
 
 `vim /etc/ld.so.conf.d/python3.conf`
 
@@ -62,7 +62,7 @@ pip3 -V
 
 `ldconfig`    #修改完成后&#xff0c;输入ldconfig 启动配置
 
-### 建立软链接
+10、建立软链接
 
 ```
 rm -rf /usr/bin/python3     #删除原文件
@@ -70,7 +70,7 @@ rm -rf /usr/bin/pip3        #删除原文件
 ln -s /usr/local/python3.7.6/bin/python3.7 /usr/bin/python3
 ln -s /usr/local/python3.7.6/bin/pip3.7 /usr/bin/pip3
 ```
-### 查询版本号安装PIP
+11、 查询版本号安装PIP
 
 python3 -V
 
