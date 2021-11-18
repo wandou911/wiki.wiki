@@ -4,6 +4,10 @@
 
 [iOS中深浅拷贝-为什么NSString使用copy](https://www.jianshu.com/p/eda4957735ee)
 
+ssh 登录终端 locale: Cannot set LC_CTYPE
+
+`export LC_ALL="en_US.UTF-8"`
+
 ### Swift
 
 * [Swift 5 通过在SceneDelegate里面改变rootViewController](https://www.jianshu.com/p/5ba2327a562e?utm_campaign=shakespeare)
