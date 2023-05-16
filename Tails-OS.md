@@ -1,0 +1,1 @@
+https://tails.boum.org/install/mac/index.en.html
